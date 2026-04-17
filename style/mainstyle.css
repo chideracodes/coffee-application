@@ -1,0 +1,312 @@
+/* ================ GOOGLE FONTS =============== */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* ================ BASE STYLE =============== */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    width: 400px;
+    height: auto;
+}
+
+button {
+    border: none;
+    outline: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* ================ CSS VARIABLES =============== */
+:root {
+    --header-height: 4rem;
+    --subtitle-font: ;
+    --z-index: 10;
+}
+
+/* ===== Fonts Families =====  */
+:root {
+    --font--outfit: "Outfit", sans-serif;
+    --font--montserrat: "Montserrat", sans-serif;
+    --font--roboto: "Roboto", sans-serif;
+    --font--dancing__script: "Dancing Script", cursive;
+}
+
+
+
+/* ================ REUSEABLE CSS CLASS =============== */
+
+.container {
+    max-width: 1024px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-inline: 1rem;
+}
+
+/* ================ HEADER =============== */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--header-height);
+    background-color: brown;
+    z-index: var(--z-index);
+    padding: 1rem;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 1rem; */
+}
+
+.nav__logo {
+    display: flex;
+    align-items: center;
+    column-gap: 14px;
+    color: white;
+    font-size: 2rem;
+    letter-spacing: 5px;
+}
+
+.nav__toggle {
+    display: inline-block;
+    text-align: center;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+}
+
+.nav__toggle:hover {
+    color: orange;
+}
+
+
+/* ===== small screen sizes =====  */
+@media screen and (max-width:524px) {
+    .nav__menu {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        background-color: brown;
+        width: 100%;
+        height: 85%;
+        border-radius: 0 0 35px 35px;
+        box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.5);
+        transition: .5s;
+    }
+
+    .nav__list {
+        padding: 4rem;
+        text-align: center;
+        margin-top: 1rem;
+    }
+
+    .nav__item {
+        margin-bottom: 1.5rem;
+
+    }
+
+    .home__content {
+        display: flex;
+        flex-direction: column;
+        align-items: initial;
+        justify-content: initial;
+    }
+
+    .nav__link {
+        color: white;
+        font-weight: 400;
+        font-size: 1.5rem;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        cursor: pointer;
+    }
+
+    .nav__link:hover {
+        border-bottom: 2px solid white;
+        color: orange;
+
+    }
+
+    /* ===== nav__close icon =====  */
+    .nav__close {
+        position: absolute;
+        top: 2rem;
+        right: 3rem;
+        transition: .3s;
+        cursor: pointer;
+        font-weight: 500;
+        font-size: 1.5rem;
+        color: white;
+    }
+
+    .nav__close:hover {
+        color: orange;
+    }
+
+    .order__btn,
+    .contact__btn {
+        width: 100%;
+    }
+
+    .home__image img {
+        position: relative;
+        bottom: 5rem;
+        width: 500px;
+        filter: drop-shadow(25px);
+    }
+
+    .home__buttons-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+}
+
+/* ===== show menu =====  */
+
+.show__menu {
+    left: 0;
+}
+
+
+/* ========== medium screen sizes =========  */
+@media screen and (min-width:992px) {
+
+    .nav__close,
+    .nav__toggle {
+        display: none;
+    }
+
+    .nav__list {
+        display: flex;
+        align-items: center;
+        margin-right: 4rem;
+    }
+
+    .nav__link {
+        color: white;
+        margin-left: 2rem;
+    }
+
+    .home__content {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+        column-gap: 3rem;
+    }
+
+    .home__buttons-container {
+        margin-bottom: 2rem;
+    }
+
+    .order__btn {
+        margin-right: 2rem;
+    }
+
+    .home__image img {
+        width: 550px;
+        height: 100%;
+    }
+
+    .home__subtitle {
+        margin-bottom: 1rem;
+    }
+
+    .nav__link:hover {
+        color: orange;
+    }
+
+}
+
+/* ================ HOME BANNER =============== */
+
+.home__section {
+    padding-top:4rem;
+    background-color: rgb(134, 48, 48);
+    width: 100%;
+    height: auto;
+}
+
+.home__container {
+    padding: 1rem 2rem;
+}
+
+
+
+.home__data {
+    margin-top: 1rem;
+}
+
+.home__subtitle {
+    font-size: 2rem;
+    font-weight: 500;
+    font-family: var(--font--dancing__script);
+    color: orange;
+    margin-bottom: 2rem;
+    letter-spacing: 5px;
+}
+
+.home__title {
+    text-transform: capitalize;
+    font-weight: 500;
+    color: white;
+    font-size: 1.9rem;
+    margin-bottom: 2rem;
+    letter-spacing: 5px;
+    font-family: var(--font--roboto);
+}
+
+.home__description {
+    color: white;
+    font-weight: 300;
+    font-family: var(--font--montserrat);
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+/* ========== order__btn ========== */
+
+.order__btn,
+.contact__btn {
+    padding: 1rem 2rem;
+    border-radius: 2.5rem;
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    font-weight: 400;
+    font-size: 1rem;
+    cursor: pointer;
+    letter-spacing: 5px;
+    margin-top: 1.5rem;
+    text-transform: capitalize;
+    transition: .4s;
+}
+
+.contact__btn:hover {
+    color: orange;
+    border-color: orange;
+}
+
+.order__btn:hover {
+    border-color: red;
+}
