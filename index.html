@@ -8,8 +8,12 @@
 
     <!-- ========== External Style Sheet ========== -->
     <link rel="stylesheet" href="style/mainstyle.css">
+
     <!-- ========== Remix Icons Link ========== -->
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <!-- ========== Swiper Css ==========  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
 </head>
 
 <body>
@@ -28,16 +32,19 @@
                         <a href="#" class="nav__link">Home</a>
                     </li>
                     <li class="nav__item">
-                        <a href="#" class="nav__link">About</a>
+                        <a href="#about" class="nav__link">About</a>
                     </li>
                     <li class="nav__item">
-                        <a href="#" class="nav__link">Testimonials</a>
+                        <a href="#testimonial" class="nav__link">Testimonials</a>
                     </li>
                     <li class="nav__item">
-                        <a href="#" class="nav__link">Gallery</a>
+                        <a href="#gallery" class="nav__link">Gallery</a>
                     </li>
                     <li class="nav__item">
-                        <a href="#" class="nav__link">Contact</a>
+                        <a href="#menu" class="nav__link">Menu</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
                     </li>
                 </ul>
 
@@ -58,8 +65,9 @@
     <!-- ========== Main ========== -->
     <main>
         <!-- ========== Home banner ========== -->
-        <section class="home__section">
+        <section class="home__section" id="#">
             <div class="home__container container">
+
                 <div class="home__content">
 
                     <!-- ========== Home Data ========== -->
@@ -78,12 +86,296 @@
                         <img src="asset/cup of _coffee.png" alt="home__image">
                     </div>
                 </div>
+
             </div>
         </section>
+        <!-- ========== About section  ========== -->
+        <section class="about__section" id="about">
+            <div class="about__container container">
+                <div class="about__content">
+                    <img src="asset/about__img.jpg" class="about-img" alt="a happy man and woman taking coffe together"
+                        class="about__image">
+                    <div class="about__data">
+                        <h3 class="about__heading">
+                            About us
+                        </h3>
+                        <p class="about__description">
+                            At Coffe HOuse in berndorf, Germany, we pride ourselves on being a go-to destination for
+                            coffee lovers and conversation seekers alike. we're dedicated to providing an
+                            exceptional coffee experience in a cozy and inviting atmosphere, where guests can relax,
+                            unwind , and enjoy their time in comfort.
+                        </p>
+
+                        <div class="social__media-handle">
+                            <i class="ri-facebook-circle-fill"></i>
+                            <i class="ri-instagram-line"></i>
+                            <i class="ri-twitter-x-line"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============= Testimonials section ========== -->
+        <section class="testimonial__section" id="testimonial">
+            <div class="box">
+                <h4 class="testimonial__title">Testimonial</h4>
+            </div>
+            <div class="testimonial__container container">
+                <div class="testimonial__data swiper">
+                    <div class="swiper-wrapper swiper__container">
+                        <div class="testimonial__details swiper-slide">
+                            <img src="asset/profile__1.jpg" alt="">
+                            <div class="testmonial__info">
+                                <h3 class="name">Sarah Johnson</h3>
+                                <p class="description">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                    Excepturi unde natus dolore temporibus est.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="testimonial__details swiper-slide">
+                            <img src="asset/profile__2.jpg" alt="">
+                            <div class="testmonial__info">
+                                <h3 class="name">John Doe</h3>
+                                <p class="description">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                    Excepturi unde natus dolore temporibus est.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="testimonial__details swiper-slide">
+                            <img src="asset/profile__3.jpg" alt="">
+                            <div class="testmonial__info">
+                                <h3 class="name">Ester smith</h3>
+                                <p class="description">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                    Excepturi unde natus dolore temporibus est.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="testimonial__details swiper-slide">
+                            <img src="asset/profile__4.jpg" alt="">
+                            <div class="testmonial__info">
+                                <h3 class="name">Suzan willson</h3>
+                                <p class="description">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                    Excepturi unde natus dolore temporibus est.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="testimonial__details swiper-slide">
+                            <img src="asset/profile__5.jpg" alt="">
+                            <div class="testmonial__info">
+                                <h3 class="name">maxzim Johnson</h3>
+                                <p class="description">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                    Excepturi unde natus dolore temporibus est.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="testimonial__details swiper-slide">
+                            <img src="asset/profile__6.jpg" alt="">
+                            <div class="testmonial__info">
+                                <h3 class="name">Edwin mathew</h3>
+                                <p class="description">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                    Excepturi unde natus dolore temporibus est.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- <div class="swiper-pagination"></div> -->
+
+                    <!-- If we need navigation buttons -->
+                    <div class="button-box">
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ========== Gallery  section ========== -->
+        <section class="gallery__section" id="gallery">
+
+            <div class="gallery__heading">
+                <h3>Gallery</h3>
+            </div>
+            <div class="gallery__container container">
+                <div class="gallery__card">
+                    <img src="asset/gallery__3.jpg" alt="">
+                    <div class="overlay">
+                        <button class="gallery__btn">see more</button>
+                    </div>
+                </div>
+
+                <div class="gallery__card">
+                    <img src="asset/gallery___4.jpg" alt="">
+                    <div class="overlay">
+                        <button class="gallery__btn">see more</button>
+                    </div>
+                </div>
+                <div class="gallery__card">
+                    <img src="asset/gallery__5.jpg" alt="">
+                    <div class="overlay">
+                        <button class="gallery__btn">see more</button>
+                    </div>
+                </div>
+
+                <div class="gallery__card">
+                    <img src="asset/gallery__6.jpg" alt="">
+                    <div class="overlay">
+                        <button class="gallery__btn">see more</button>
+                    </div>
+                </div>
+
+                <div class="gallery__card">
+                    <img src="asset/coffee.jpg" alt="">
+                    <div class="overlay">
+                        <button class="gallery__btn">see more</button>
+                    </div>
+                </div>
+
+                <div class="gallery__card">
+                    <img src="asset/menu__1.jpg" alt="">
+                    <div class="overlay">
+                        <button class="gallery__btn">see more</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ========== Our menu section ========== -->
+        <section class="menu__section" id="menu">
+            <div class="menu__container container">
+                <h3 class=" menu__title">Our menu</h3>
+                <div class="menu__data">
+                    <div class="menu__details">
+                        <div>
+                            <img src="asset/menu__1.jpg" alt="">
+                        </div>
+                        <h4>Hot Beverages</h4>
+                        <p>wide range of streaming hot coffee to make you fresh and light.</p>
+                    </div>
+
+                    <div class="menu__details">
+                        <div>
+                            <img src="asset/menu__6.jpg" alt="">
+                        </div>
+                        <h4>Burger and french fries</h4>
+                        <p>Quick bites to satisfy your small size hunger</p>
+                    </div>
+
+                    <div class="menu__details">
+                        <div>
+                            <img src="asset/menu__3.jpg" alt="">
+                        </div>
+                        <h4>Cold Beverages</h4>
+                        <p>creamy and ferthy cold coffee to make you cool.</p>
+                    </div>
+
+                    <div class="menu__details">
+                        <div>
+                            <img src="asset/menu__1.jpg" alt="">
+                        </div>
+                        <h4>Refreshment</h4>
+                        <p>fruit and icy refreshing to make you refresh</p>
+                    </div>
+
+                    <div class="menu__details">
+                        <div>
+                            <img src="asset/menu__4.jpg" alt="">
+                        </div>
+                        <h4>Special Combos</h4>
+                        <p>Your favourite eating and drinking combinations</p>
+                    </div>
+
+                    <div class="menu__details">
+                        <div>
+                            <img src="asset/menu__5.jpg" alt="">
+                        </div>
+                        <h4>Dessert</h4>
+                        <p>salute your potatoes and take you on a culinary treat </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== Contact us section ========== -->
+        <section class="contact__section" id="contact">
+            <div class="contact__title">
+                <h5>Contact us</h5>
+            </div>
+
+            <div class="contact__container container">
+                <div class="contact__address">
+                    <p>
+                        <i class="ri-map-pin-line"></i>
+                        <span>123 Campsite Avenue, Wilderness CA 98765</span>
+                    </p>
+                    <p>
+                        <i class="ri-phone-line"></i>
+                        <span>+123 456 7890</span>
+                    </p>
+
+                    <p>
+                        <i class="ri-mail-line"></i>
+                        <span>Mon - Fri 9:00 AM - 5:00 PM</span>
+                    </p>
+
+                    <p>
+                        <i class="ri-time-line"></i>
+                        <span>Mon - Fri 9:00 AM - 5:00 PM</span>
+                    </p>
+                    <p>
+                        <i class="ri-time-line"></i>
+                        <span>Saturday: 10:00 AM - 3:00 PM</span>
+                    </p>
+                    <p>
+                        <i class="ri-time-line"></i>
+                        <span>Sunday: Closed</span>
+                    </p>
+                    <p>
+                        <i class="ri-global-fill"></i>
+                        <span>www.coffeehouse.com</span>
+                    </p>
+                </div>
+
+                <div class="contact__form">
+                    <form action="#">
+                        <input type="text" name="for name" id="name" placeholder="your name here...">
+                        <input type="email" name="for email" id="email" placeholder="your email here...">
+                        <textarea name="message" id="message_value" placeholder="your message here..."></textarea>
+                        <div class="buton_container">
+                            <button class="submit_btn">submit</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+
     </main>
-    
+
+    <!-- ========== Scroll Up ==========  -->
+
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="ri-arrow-up-long-line"></i>
+    </a>
+
     <!-- =========== Scroll Reveal ==========  -->
     <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- =========== Swiper Js  ==========  -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 
     <!-- ========== Script ========== -->
     <script src="javascript/main.js"></script>
